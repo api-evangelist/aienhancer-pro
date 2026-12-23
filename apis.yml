@@ -1,0 +1,31 @@
+aid: aienhancer-pro
+name: aienhancer.pro
+description: 'aienhancer.pro is a company surfaced via the API Evangelist harvest backlog (source: new-submission)
+  and added to the network as a stub for full-pipeline profiling.'
+url: https://artifacts.apis.io/aienhancer-pro/apis.yml
+x-type: company
+x-source: harvest:new-submission
+x-tier: stub
+x-tier-reason: harvest
+specificationVersion: '0.20'
+created: '2026-12-23'
+modified: '2026-12-23'
+tags:
+- Company
+apis: []
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+- FN: APIs.json
+  email: info@apis.io
+common:
+- type: Website
+  url: https://aienhancer.pro
+- type: Documentation
+  url: https://aienhancer.pro/llms.txt
+x-submission-notes: 'OWNER SUBMISSION. AIEnhancer.pro: AI Photo Enhancer for Whole Shoots. Batch AI photo
+  enhancer for photographers: drop up to 300 photos, pick a preset, preview the look on 3, then download
+  one ZIP at 2K, 4K or 8K. Switch language Get Started Batch AI photo enhancer One preset, every photo,
+  one ZIP. Drop the shoot, pre'
+x-submission-probe: 2026-12-23 root 200 109569 0 -> aienhancer.pro/; invented path 404; /openapi.json
+  404; /llms.txt 200
